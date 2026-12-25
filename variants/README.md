@@ -38,6 +38,11 @@ saves some RAM and flash space by removing the Bluetooth stack.
 The saved IRAM enables us to make the Toit interpreter a little faster
 and add support for external RAM (PSRAM, aka SPIRAM).
 
+## esp32-ulp
+
+A [variant](esp32-ulp/) for ESP32 boards that supports programs on the
+ultra-low-power coprocessor (ULP), which continues to run in deep sleep.
+
 ## esp32-eth-clk-out0 and esp32-eth-clk-out17
 
 A variant for ESP32 boards with Ethernet and a clock output on pin 0/17.
